@@ -1,0 +1,7 @@
+Introducción
+Objetivos
+Conceptos teóricos
+Técnicas y herramientas
+Aspectos relevantes del proyecto
+Trabajos relacionados
+Conclusiones
