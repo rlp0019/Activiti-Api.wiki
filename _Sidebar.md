@@ -1,4 +1,4 @@
-* [Introdución](https://github.com/rlp0019/Activiti-Api/wiki/Conceptos-te%C3%B3ricos)
+* [Introdución](https://github.com/rlp0019/Activiti-Api/wiki/Introduci%C3%B3n)
 * Objetivos
 * Conceptos teóricos
 * Técnicas y herramientas
