@@ -6,9 +6,15 @@ Para ello, se utilizará Activiti-Api, un proyecto desarrollado por David Blanco
 Entre las partes del proyecto se pueden encontrar:
 
 * Introducción: pretende presentar las ideas tras el proyecto.
+
 * Objetivos: donde se detallan las tareas que se han llevado a cabo y el fin de las mismas.
+
 * Conceptos teóricos: explica los distintos aspectos teóricos necesarios para la realización o comprensión del proyecto.
+
 * Técnicas y herramientas: presenta las herramientas utilizadas y su funcionamiento, así como los aspectos relevantes de las técnicas utilizadas.
+
 * Aspectos relevantes del proyecto: incluye los aspectos que han sido los más destacados dentro de la realización del proyecto, tanto aquellos que han presentado una gran dificultad como los que considero más importantes.
+
 * Trabajos relacionados: muestra una serie de trabajos previos a este, que guardan algún tipo de relación y han servido para la realización del mismo.
+
 * Conclusiones: contiene un resumen de los objetivos y conocimientos alcanzados mediante la realización de este proyecto.
