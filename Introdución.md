@@ -1,1 +1,4 @@
-.
+Vivimos en una época en la que la cantidad de proyectos e información en plataformas como GitHub es inmensa y puede ser utilizada para poder obtener una idea aproximada de la situación del trabajo que uno mismo está llevando a cabo.
+
+Este trabajo tiene como propósito el poder realizar comparaciones entre distintos proyectos, para obtener una medida aproximada de la actividad que estamos teniendo en nuestro proyecto con respecto a otros.
+Para ello, se utilizará Activiti-Api, un proyecto desarrollado por David Blanco Alonso que nos permite obtener determinadas métricas que se usarán en las comparaciones.
