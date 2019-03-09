@@ -1,4 +1,4 @@
-Las herramientas utilizadas son las siguientes:
+# Las herramientas utilizadas son las siguientes:
 
 ### Eclipse Java
 Eclipse Java es un entorno de desarrollo integrado perteneciente a la plataforma de software Eclipse, soportada por la comunidad también llamada Eclipse. [1](https://es.wikipedia.org/wiki/Eclipse_(software))
@@ -27,7 +27,7 @@ Apache OpenOffice es una suite de oficina de código abierto, disponible en múl
 
 OpenOffice se utiliza como procesador de texto y software para la presentación de la documentación del TFG.
 
-Las herramientas que se han tenido en cuenta:
+# Las herramientas que se han tenido en cuenta:
 
 ### LaTeX
 LaTeX es un sistema de composición de textos orientado a la creación de documentos escritos. Gracias a sus características y a las posibilidades que ofrece, es habitualmente usado en la creación de artículos y libros científicos. [7](https://es.wikipedia.org/wiki/LaTeX)
