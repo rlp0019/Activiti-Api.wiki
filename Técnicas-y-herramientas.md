@@ -21,3 +21,15 @@ JUnit es la biblioteca utilizada para la realización de las pruebas del TFG.
 JaCoCo o Java Code Coverage Tools es una herramienta que permite conocer que partes del código de un proyecto han sido ejecutadas durante las pruebas realizadas. [5](https://en.wikipedia.org/wiki/Java_code_coverage_tools)
 
 JaCoCo es una herramienta utilizada en el TFG para medir la cantidad de código probado.
+
+### OpenOffice
+Apache OpenOffice es una suite de oficina de código abierto, disponible en múltiples idiomas y para varias plataformas. Ofrece aplicaciones para el procesamiento de palabras, hojas de cálculo, presentaciones, etc.
+
+OpenOffice se utiliza como procesador de texto y software para la presentación de la documentación del TFG.
+
+Las herramientas que se han tenido en cuenta:
+
+### LaTeX
+LaTeX es un sistema de composición de textos orientado a la creación de documentos escritos. Gracias a sus características y a las posibilidades que ofrece, es habitualmente usado en la creación de artículos y libros científicos. [7](https://es.wikipedia.org/wiki/LaTeX)
+
+LaTeX ha sido valorado como opción frente a OpenOffice.
