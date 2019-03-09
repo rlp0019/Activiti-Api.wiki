@@ -23,7 +23,7 @@ JaCoCo o Java Code Coverage Tools es una herramienta que permite conocer que par
 JaCoCo es una herramienta utilizada en el TFG para medir la cantidad de código probado.
 
 ### OpenOffice
-Apache OpenOffice es una suite de oficina de código abierto, disponible en múltiples idiomas y para varias plataformas. Ofrece aplicaciones para el procesamiento de palabras, hojas de cálculo, presentaciones, etc.
+Apache OpenOffice es una suite de oficina de código abierto, disponible en múltiples idiomas y para varias plataformas. Ofrece aplicaciones para el procesamiento de palabras, hojas de cálculo, presentaciones, etc. [6](https://www.openoffice.org/es/por-que/)
 
 OpenOffice se utiliza como procesador de texto y software para la presentación de la documentación del TFG.
 
