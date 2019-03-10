@@ -41,3 +41,5 @@ GitStats ha sido valorado como opción para realizar el TFG en vez de utilizar A
 
 ### Vaadin
 Vaadin es una plataforma que permite el desarrollo de aplicaciones web mediante el uso de componentes web y un framework para aplicaciones Java. Permite la implementación de HTML5 utilizando el lenguaje Java. [9](https://es.wikipedia.org/wiki/Vaadin)
+
+Vaadin ha sido valorado como opción para realizar el TFG en formato web.
