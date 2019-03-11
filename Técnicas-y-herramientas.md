@@ -27,19 +27,34 @@ Apache OpenOffice es una suite de oficina de código abierto, disponible en múl
 
 OpenOffice se utiliza como procesador de texto y software para la presentación de la documentación del TFG.
 
+### ZenHub
+ZenHub es una aplicación web de mantenimiento que permite tratar y distribuir los distintos issues que existen en un proyecto en GitHub en diferentes paneles, para indicar el grado de progresión que lleva. Permite también todas las opciones que se dan en GitHub, pero de una forma más ordenada apoyando la metodología ágil. [7](https://www.zenhub.com/)
+
+ZenHub se utiliza como panel de control de los issues del TFG.
+
+### Codacy
+Codacy es una herramienta que permite la revisión automática de código que permite a los desarrolladores ubicar errores o código problemático para poder solventarlo. [8](https://xebialabs.com/technology/codacy/)
+
+Codacy se utiliza como herramienta de análisis de código, para detectar posibles errores en el TFG.
+
+### Travis CI
+Travis es un servicio de integración continua utilizado para realizar las build y los test de proyectos ubicados en GitHub. [9](https://en.wikipedia.org/wiki/Travis_CI)
+
+Travis CI se ha utilizado para probar que las build sean correctas en el TFG.
+
 # Las herramientas que se han tenido en cuenta:
 
 ### LaTeX
-LaTeX es un sistema de composición de textos orientado a la creación de documentos escritos. Gracias a sus características y a las posibilidades que ofrece, es habitualmente usado en la creación de artículos y libros científicos. [7](https://es.wikipedia.org/wiki/LaTeX)
+LaTeX es un sistema de composición de textos orientado a la creación de documentos escritos. Gracias a sus características y a las posibilidades que ofrece, es habitualmente usado en la creación de artículos y libros científicos. [10](https://es.wikipedia.org/wiki/LaTeX)
 
 LaTeX ha sido valorado como opción frente a OpenOffice.
 
 ### GitStats
-GitStats es un generador de estadísticas para repositorios Git. Revisa el repositorio y genera estadísticas de su historial en formato HTML. [8](http://gitstats.sourceforge.net/)
+GitStats es un generador de estadísticas para repositorios Git. Revisa el repositorio y genera estadísticas de su historial en formato HTML. [11](http://gitstats.sourceforge.net/)
 
 GitStats ha sido valorado como opción para realizar el TFG en vez de utilizar Activiti-Api.
 
 ### Vaadin
-Vaadin es una plataforma que permite el desarrollo de aplicaciones web mediante el uso de componentes web y un framework para aplicaciones Java. Permite la implementación de HTML5 utilizando el lenguaje Java. [9](https://es.wikipedia.org/wiki/Vaadin)
+Vaadin es una plataforma que permite el desarrollo de aplicaciones web mediante el uso de componentes web y un framework para aplicaciones Java. Permite la implementación de HTML5 utilizando el lenguaje Java. [12](https://es.wikipedia.org/wiki/Vaadin)
 
 Vaadin ha sido valorado como opción para realizar el TFG en formato web.
