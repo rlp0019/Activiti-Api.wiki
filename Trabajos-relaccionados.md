@@ -1,7 +1,7 @@
 Existen una serie de proyectos anteriores a este mismo que guardan relación con los temas tratados:
 
-### GitStats [1](http://gitstats.sourceforge.net/)
-GitStats es un generador de estadísticas sobre repositorios git. Se dedica a estudiar el repositorio y generar estadísticas interesantes de su historial en formato HTML.
+### GitStats
+GitStats es un generador de estadísticas sobre repositorios git. Se dedica a estudiar el repositorio y generar estadísticas interesantes de su historial en formato HTML. [1](http://gitstats.sourceforge.net/)
 
 Las estadísticas sobre las que genera las estadísticas son las siguientes:
 
