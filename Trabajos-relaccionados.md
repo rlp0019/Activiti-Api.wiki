@@ -10,3 +10,14 @@ Las estadísticas sobre las que genera las estadísticas son las siguientes:
 * Autores, con una lista con su nombre, su porcentaje de commit, las fechas de su primer y último commit y su edad, así como el autor del mes y el autor del año.
 * Archivos y su cantidad por por fecha o las extensiones.
 * Líneas de código por su fecha.
+
+### Activiti-Api
+Activiti-Api es un proyecto que se apoya en los datos que proporciona GitHub sobre un repositorio y muestra una serie de métricas basadas en sPACE: Software Project Assessment in the Course of Evolution, una tesis llevada a cabo por Jacek Ratzinger. [2](https://github.com/dba0010/Activiti-Api/blob/master/Activiti-api/Documentaci%C3%B3n/Monitor%20multiplataforma%20de%20la%20actividad%20de%20un%20proyecto.pdf)
+
+Activiti-Api tiene como objetivo el obtener una cuantificación del trabajo realizado, a la vez que se busca tener una visión sobre el desarrollo, su evolución y estado actual de un proyecto.
+
+Las métricas utilizadas se dividen en 4 grupos principales:
+* Medición de equipo, que indican el número de personas trabajando en el proyecto, así como una aproximación al trabajo que han realizado, y entre las que se encuentran los cambios por cada autor, los issues por autor o el contador de autores.
+* El proceso de orientación, que muestran el comportamiento de los miembros del proyecto con respecto a los issues. En este grupo se muestran el número total de issues, el número de issues cerrados o la media de días que se ha tardado en cerrar un issue, entre otros.
+* Restricciones temporales, donde encontraremos las medidas que indican el tiempo invertido en cada una de las acciones para poder prever una evolución del proyecto. Entre estas tenemos, por ejemplo, la media de días por cambio, la fecha de la última modificación o los días entre el primer y el último commit, etc.
+* Importancia del proyecto, que únicamente tiene el número de favoritos del proyecto.
