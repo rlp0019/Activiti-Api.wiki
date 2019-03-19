@@ -7,6 +7,9 @@ El desglose de la mejora puede dividirse en dos partes: el propio código y el a
 
 Y la parte gráfica consta de:
 
-* Eliminada completamente la interfaz anterior, creada con Java Swing, y creada una totalmente nueva utilizando Java FX.
+* Eliminada completamente la interfaz anterior, hecha con Java Swing, y creada una totalmente nueva utilizando Java FX.
 
-Todo ello desarrollado siguiendo metodología ágil e integración continua.
+Estos cambios se han desarrollado siguiendo integración y testeo continuos, por tanto también ha existido como objetivo el correcto aprendizaje y uso de las herramientas necesarias para ello:
+Codacy, Travis CI, Ant o Jacoco entre otras.
+
+Y finalmente, todo ello se ha realizado siguiendo metodología ágil Scrum, dividiendo el tiempo en milestones de 15 días aproximadamente y realizando reuniones al finalizar los mismos para comentar los cambios realizados en cada uno de ellos y establecer las nuevas tareas del siguiente.
