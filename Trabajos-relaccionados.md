@@ -21,3 +21,24 @@ Las métricas utilizadas se dividen en 4 grupos principales:
 * El proceso de orientación, que muestran el comportamiento de los miembros del proyecto con respecto a los issues. En este grupo se muestran el número total de issues, el número de issues cerrados o la media de días que se ha tardado en cerrar un issue, entre otros.
 * Restricciones temporales, donde encontraremos las medidas que indican el tiempo invertido en cada una de las acciones para poder prever una evolución del proyecto. Entre estas tenemos, por ejemplo, la media de días por cambio, la fecha de la última modificación o los días entre el primer y el último commit, etc.
 * Importancia del proyecto, que únicamente tiene el número de favoritos del proyecto.
+
+De forma indirecta, puesto que son proyectos en los que se ha basado Activiti-Api, y por tanto, que influyen en el desarrollo de éste mismo, están los siguientes:
+
+### StatCVS
+StatCVS es un software de código abierto que utiliza JFreeChart para generar documentos HTML que contienen tablas y gráficos que describen el desarrollo de un repositorio CVS. [3](http://statcvs.sourceforge.net/)
+
+Algunos ejemplos de esos gráficos son:
+* Las líneas de código por cada autor.
+* La actividad de cada autor.
+* La cantidad de ficheros.
+* La media de tamaño de cada fichero, etc.
+
+### StatSVN
+StatSVN es una aplicación de código abierto basada en StatCVS y que también utiliza JFreeChart para generar nuevamente documentos HTML con tablas y gráficos sobre el desarrollo de un repositorio Subversión. [4](http://statsvn.org/)
+
+Los gráficos y tablas que genera son las mismas que StatCVS.
+
+### sPACE
+sPACE o Software Project Assessment in the Course of Evolution es una tesis desarrollada por Jacek Ratzinger y que ha servido para obtener las definiciones de las métricas que utiliza Activiti-Api, que permiten obtener una visión general sobre la evolución de un proyecto, su calidad o el trabajo en equipo llevado a cabo. [5](https://www.inf.usi.ch/jazayeri/docs/Thesis_Jacek_Ratzinger.pdf)
+
+sPACE es una tesis mucho más amplia, que también abarca el minado de datos, la refactorización, los defectos o la predicción de las acciones que se van a llevar a cabo en un proyecto software.
