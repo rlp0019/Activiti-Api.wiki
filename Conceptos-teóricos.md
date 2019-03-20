@@ -1,12 +1,23 @@
 Existen una serie de conceptos que hay que conocer para poder entender la realización del proyecto:
 
 ### Integración continua
-La integración continua es una práctica del desarrollo del software en la cual los desarrolladores de un proyecto juntan los cambios en un repositorio común, en este caso GitHub, tras lo cual se compilan las versiones, en caso de que exista más de una, y se realizan los distintos test para comprobar si existen errores en cada una de ellas, para poder generar reportes luego. [1](https://es.wikipedia.org/wiki/Integraci%C3%B3n_continua) [2](https://aws.amazon.com/es/devops/continuous-integration/)
+La integración continua es una práctica del desarrollo del software en la cual los desarrolladores de un proyecto juntan los cambios en un repositorio común, en este caso GitHub, tras lo cual se compilan las versiones, en caso de que exista más de una, y se realizan los distintos test para comprobar si existen errores en cada una de ellas, para poder generar reportes luego. [1](https://es.wikipedia.org/wiki/Integraci%C3%B3n_continua)
 
-Los objetivos clave de la integración continua consisten en la posibilidad de detectar y solventar errores con gran rapidez, mejorar la calidad del software y código desarrollado y, en general, reducir el tiempo que se tarda en validar, publicar nuevas versiones o probar el código, debido a la automatización de todo el proceso.
+Los objetivos clave de la integración continua consisten en la posibilidad de detectar y solventar errores con gran rapidez, mejorar la calidad del software y código desarrollado y, en general, reducir el tiempo que se tarda en validar, publicar nuevas versiones o probar el código, debido a la automatización de todo el proceso. [2](https://aws.amazon.com/es/devops/continuous-integration/)
 
 Nació como solución a la forma de trabajar que existía anteriormente, la cual consistía en que cada desarrollador trabajase en privado y únicamente se combinasen todas las partes al finalizar el proyecto, lo que tenía como resultado una gran cantidad de errores y problemas de incompatibilidad que producían un retardo considerable en las actualizaciones de las versiones para los clientes.  
 Es por ello que a menudo la integración continua está asociada con las metodologías de programación extrema o desarrollo ágil.
 
+### Calidad del software y medidas de calidad
+Todo proyecto tiene como objetivo desarrollar software de la mayor calidad, que cumpla con los requisitos y expectativas de los clientes a los que va dirigido, o que incluso llegue a superarlos. [3](https://es.wikipedia.org/wiki/Calidad_de_software)
 
+La calidad del software se considera entonces como las características propias del software que se quieren controlar y asegurar, así como la aptitud del software para poder satisfacer las necesidades de los clientes.  
+Para medir la calidad se utilizan las medidas o indicadores, constituidos como una métrica o un conjunto de éstas, que proporcionan una indicación cuantitativa acerca de la extensión, la cantidad, la capacidad u otras cualidades del software.
 
+Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas de forma efectiva y que se validen para probar su valor. Para definirlas, se ha de determinar un rango de valores significativo y que la métrica se adapte a ese valor. Además, hay que tener en cuenta un conjunto de factores:
+* Debe ser relativamente fácil calcular la métrica y no debe exigir demasiado tiempo o esfuerzo.
+* Las métricas deben ser intuitivas y guardar relación con el atributo que se está midiendo.
+* También han de presentar resultados que no permitan la ambigüedad.
+* El cálculo matemático de las métricas, en caso de que lo haya, no debe emplear medidas que den como consecuencia unidades extrañas.
+* Cualquier métrica ha de ser independiente del lenguaje de programación utilizado.
+* Las métricas deben ayudar a conseguir un producto final de alta calidad.
