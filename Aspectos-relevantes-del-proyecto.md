@@ -8,5 +8,7 @@ En cuanto a los elementos que he decidido mantener están:
 * Todo el motor que permite identificar cada una de las métricas.
 * Y finalmente, el lector, que es el encargado, a través de varias interfaces, de obtener los datos del repositorio GitHub.
 
-### Automatización de procesos
+### Integración continua.
+Otros de los puntos a destacar en el proyecto es la automatización de los procesos necesarios para su desarrollo. Gracias a la inclusión de Ant y su correcta configuración, el proyecto puede compilar los archivos, obtener la distribución en formato .jar y realizar los test propuestos.
 
+También he incluido la librería Jacoco y la integración con Codacy, para poder obtener un reporte que muestre la cantidad de código que se está probando en los test y aquel que aún queda por probar, para tratar de obtener una cobertura lo más cercana posible al total del código y evitar así posibles incidencias.
