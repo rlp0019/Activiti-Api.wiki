@@ -12,7 +12,7 @@ Es por ello que a menudo la integración continua está asociada con las metodol
 Todo proyecto tiene como objetivo desarrollar software de la mayor calidad, que cumpla con los requisitos y expectativas de los clientes a los que va dirigido, o que incluso llegue a superarlos. [3](https://es.wikipedia.org/wiki/Calidad_de_software)
 
 La calidad del software se considera entonces como las características propias del software que se quieren controlar y asegurar, así como la aptitud del software para poder satisfacer las necesidades de los clientes.  
-Para medir la calidad se utilizan las medidas o indicadores, constituidos como una métrica o un conjunto de éstas, que proporcionan una indicación cuantitativa acerca de la extensión, la cantidad, la capacidad u otras cualidades del software.
+Para medir la calidad se utilizan las medidas o indicadores, constituidos como una métrica o un conjunto de éstas, que proporcionan una indicación cuantitativa acerca de la extensión, la cantidad, la capacidad u otras cualidades del software. [4](https://sites.google.com/site/portafoliocarlosmacallums/unidad-ii/medidasmetricaseindicadoresdecalidaddesoftware)
 
 Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas de forma efectiva y que se validen para probar su valor. Para definirlas, se ha de determinar un rango de valores significativo y que la métrica se adapte a ese valor. Además, hay que tener en cuenta un conjunto de factores:
 * Debe ser relativamente fácil calcular la métrica y no debe exigir demasiado tiempo o esfuerzo.
