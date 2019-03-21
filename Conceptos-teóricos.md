@@ -1,4 +1,4 @@
-Existen una serie de conceptos que hay que conocer para poder entender la realización del proyecto:
+Existen una serie de conceptos que hay que conocer para poder entender todos los aspectos del proyecto:
 
 ### Integración continua
 La integración continua es una práctica del desarrollo del software en la cual los desarrolladores de un proyecto juntan los cambios en un repositorio común, en este caso GitHub, tras lo cual se compilan las versiones, en caso de que exista más de una, y se realizan los distintos test para comprobar si existen errores en cada una de ellas, para poder generar reportes luego. [1](https://es.wikipedia.org/wiki/Integraci%C3%B3n_continua)
@@ -21,3 +21,21 @@ Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas 
 * El cálculo matemático de las métricas, en caso de que lo haya, no debe emplear medidas que den como consecuencia unidades extrañas.
 * Cualquier métrica ha de ser independiente del lenguaje de programación utilizado.
 * Las métricas deben ayudar a conseguir un producto final de alta calidad.
+
+### Pruebas de software
+Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código.
+
+Su clasificación depende del punto de vista, desde el punto de vista de la posibilidad de ejecución de código, tenemos:
+* Estáticas, si no ejecutan el código de la aplicación y únicamente se dedican a comprobar la documentación.
+* Dinámicas, si ejecutan el código desarrollado.
+
+Atendiendo al tipo de ejecución nos encontramos con otros dos tipos:
+* Manuales, si dependen del factor humano para poder ejecutarlas.
+* Automáticas, si se pueden realizar sin que una persona se encargue de ejecutarlas.
+
+Según el enfoque tenemos otros tres tipos:
+* Pruebas de caja blanca, centradas en los detalles internos del código desarrollado, por lo que están muy relacionadas con el código.
+* Pruebas de caja negra, que se centran en dar la salida adecuada a las entradas recibidas, sin tener en cuenta la funcionalidad interna.
+* Testing aleatorio, centrado en dar respuestas válidas a los valores aleatorios generados.
+
+Finalmente, dependiendo de lo que comprueben, tenemos las pruebas funcionales con test como los unitarios, de componentes, de integración, etc. y las no funcionales, con test como los de compatibilidad, de seguridad, de stress, etc.
