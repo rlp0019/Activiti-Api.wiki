@@ -23,7 +23,7 @@ Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas 
 * Las métricas deben ayudar a conseguir un producto final de alta calidad.
 
 ### Pruebas de software
-Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código.
+Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código. [5](https://es.wikipedia.org/wiki/Pruebas_de_software)
 
 Su clasificación depende del punto de vista, desde el punto de vista de la posibilidad de ejecución de código, tenemos:
 * Estáticas, si no ejecutan el código de la aplicación y únicamente se dedican a comprobar la documentación.
@@ -34,8 +34,8 @@ Atendiendo al tipo de ejecución nos encontramos con otros dos tipos:
 * Automáticas, si se pueden realizar sin que una persona se encargue de ejecutarlas.
 
 Según el enfoque tenemos otros tres tipos:
-* Pruebas de caja blanca, centradas en los detalles internos del código desarrollado, por lo que están muy relacionadas con el código.
-* Pruebas de caja negra, que se centran en dar la salida adecuada a las entradas recibidas, sin tener en cuenta la funcionalidad interna.
-* Testing aleatorio, centrado en dar respuestas válidas a los valores aleatorios generados.
+* Pruebas de caja blanca, centradas en los detalles internos del código desarrollado, por lo que están muy relacionadas con el código. [6](https://es.wikipedia.org/wiki/Pruebas_de_caja_blanca)
+* Pruebas de caja negra, que se centran en dar la salida adecuada a las entradas recibidas, sin tener en cuenta la funcionalidad interna. [7](https://es.wikipedia.org/wiki/Caja_negra_(sistemas))
+* Testing aleatorio, centrado en dar respuestas válidas a los valores aleatorios generados. [8](https://es.wikipedia.org/wiki/Testing_aleatorio)
 
 Finalmente, dependiendo de lo que comprueben, tenemos las pruebas funcionales con test como los unitarios, de componentes, de integración, etc. y las no funcionales, con test como los de compatibilidad, de seguridad, de stress, etc.
