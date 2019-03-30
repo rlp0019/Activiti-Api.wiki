@@ -13,6 +13,8 @@ En este proyecto se ha seguido una integración continua compuesta por:
 * Pruebas continuas que se han compilado y ejecutado sobre cada cambio para comprobar el correcto funcionamiento del proyecto en cada commit.
 * Calidad y mejora continua, refactorizando el código inicial para una mejor calidad (gracias a la ayuda de Codacy) y facilitar el desarrollo de futuras funciones, siempre manteniendo la funcionalidad del proyecto.
 
+![Integración](https://ibb.co/303p8q4)
+
 ### Calidad del software y medidas de calidad
 Todo proyecto tiene como objetivo desarrollar software de la mayor calidad, que cumpla con los requisitos y expectativas de los clientes a los que va dirigido, o que incluso llegue a superarlos. [3](https://es.wikipedia.org/wiki/Calidad_de_software)
 
