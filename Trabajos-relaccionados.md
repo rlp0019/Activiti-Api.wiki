@@ -1,5 +1,6 @@
 Existen una serie de proyectos anteriores a este mismo que guardan relación con los temas tratados:
 
+## Proyectos
 ### GitStats
 GitStats es un generador de estadísticas sobre repositorios git. Se dedica a estudiar el repositorio y generar estadísticas interesantes de su historial en formato HTML. [1](http://gitstats.sourceforge.net/)
 
@@ -38,6 +39,7 @@ StatSVN es una aplicación de código abierto basada en StatCVS y que también u
 
 Los gráficos y tablas que genera son las mismas que StatCVS.
 
+## Trabajos teóricos
 ### sPACE
 sPACE o Software Project Assessment in the Course of Evolution es una tesis desarrollada por Jacek Ratzinger y que ha servido para obtener las definiciones de las métricas que utiliza Activiti-Api, que permiten obtener una visión general sobre la evolución de un proyecto, su calidad o el trabajo en equipo llevado a cabo. [5](https://www.inf.usi.ch/jazayeri/docs/Thesis_Jacek_Ratzinger.pdf)
 
