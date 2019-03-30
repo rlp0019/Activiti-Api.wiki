@@ -8,6 +8,11 @@ Los objetivos clave de la integración continua consisten en la posibilidad de d
 Nació como solución a la forma de trabajar que existía anteriormente, la cual consistía en que cada desarrollador trabajase en privado y únicamente se combinasen todas las partes al finalizar el proyecto, lo que tenía como resultado una gran cantidad de errores y problemas de incompatibilidad que producían un retardo considerable en las actualizaciones de las versiones para los clientes.  
 Es por ello que a menudo la integración continua está asociada con las metodologías de programación extrema o desarrollo ágil.
 
+En este proyecto se ha seguido una integración continua compuesta por:
+* Compilación continua del código desarrollado y subido mediante un commit a GitHub.
+* Pruebas continuas que se han compilado y ejecutado sobre cada cambio para comprobar el correcto funcionamiento del proyecto en cada commit.
+* Calidad y mejora continua, refactorizando el código inicial para una mejor calidad (gracias a la ayuda de Codacy) y facilitar el desarrollo de futuras funciones, siempre manteniendo la funcionalidad del proyecto.
+
 ### Calidad del software y medidas de calidad
 Todo proyecto tiene como objetivo desarrollar software de la mayor calidad, que cumpla con los requisitos y expectativas de los clientes a los que va dirigido, o que incluso llegue a superarlos. [3](https://es.wikipedia.org/wiki/Calidad_de_software)
 
@@ -25,17 +30,12 @@ Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas 
 ### Pruebas de software
 Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código. [5](https://es.wikipedia.org/wiki/Pruebas_de_software)
 
-Su clasificación depende del punto de vista, desde el punto de vista de la posibilidad de ejecución de código, tenemos:
-* Estáticas, si no ejecutan el código de la aplicación y únicamente se dedican a comprobar la documentación.
+Su clasificación depende del punto de vista, por lo que voy a exponer los puntos de vista de las pruebas utilizadas.
+Desde el punto de vista de la posibilidad de ejecución de código, he utilizado:
 * Dinámicas, si ejecutan el código desarrollado.
 
-Atendiendo al tipo de ejecución nos encontramos con otros dos tipos:
+Atendiendo al tipo de ejecución nos encontramos con otros dos tipos que he utilizado indistintamente:
 * Manuales, si dependen del factor humano para poder ejecutarlas.
 * Automáticas, si se pueden realizar sin que una persona se encargue de ejecutarlas.
-
-Según el enfoque tenemos otros tres tipos:
-* Pruebas de caja blanca, centradas en los detalles internos del código desarrollado, por lo que están muy relacionadas con el código. [6](https://es.wikipedia.org/wiki/Pruebas_de_caja_blanca)
-* Pruebas de caja negra, que se centran en dar la salida adecuada a las entradas recibidas, sin tener en cuenta la funcionalidad interna. [7](https://es.wikipedia.org/wiki/Caja_negra_(sistemas))
-* Testing aleatorio, centrado en dar respuestas válidas a los valores aleatorios generados. [8](https://es.wikipedia.org/wiki/Testing_aleatorio)
 
 Finalmente, dependiendo de lo que comprueben, tenemos las pruebas funcionales con test como los unitarios, de componentes, de integración, etc. y las no funcionales, con test como los de compatibilidad, de seguridad, de stress, etc.
