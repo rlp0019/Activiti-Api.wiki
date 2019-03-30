@@ -27,6 +27,8 @@ Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas 
 * Cualquier métrica ha de ser independiente del lenguaje de programación utilizado.
 * Las métricas deben ayudar a conseguir un producto final de alta calidad.
 
+En el proyecto se ha tratado de mantener la funcionalidad inicial en todo momento, tratando de mejorar la facilidad de uso y el aspecto visual, así como incluyendo mejoras en la herramienta.
+
 ### Pruebas de software
 Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código. [5](https://es.wikipedia.org/wiki/Pruebas_de_software)
 
