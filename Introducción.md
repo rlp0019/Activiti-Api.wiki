@@ -1,9 +1,12 @@
 Vivimos en una época en la que la cantidad de proyectos e información en plataformas como GitHub es inmensa y puede ser utilizada para poder obtener una idea aproximada de la situación del trabajo que uno mismo está llevando a cabo.
 
-Este trabajo tiene como propósito el poder realizar comparaciones entre distintos proyectos, para obtener una medida aproximada de la actividad que estamos teniendo en nuestro proyecto con respecto a otros.
-Para ello, se utilizará Activiti-Api, un proyecto desarrollado por David Blanco Alonso que nos permite obtener determinadas métricas que se usarán en las comparaciones.
+Gracias a diferentes herramientas, podemos obtener esa información y tratarla, para obtener una idea general de las estadísticas que rodean al trabajo alojado en un repositorio. La motivación de este proyecto es dar respuesta a no sólo el cuando se ha desarrollado el proyecto sino también al cómo.  
+Para ello, se utilizan métricas de evolución del software, que nos muestran valores sobre la colaboración de todos los autores o cómo se ha modificado el proyecto a lo largo del tiempo.
 
-Entre las partes del proyecto se pueden encontrar:
+En resumen, este trabajo tiene como propósito el poder realizar comparaciones entre distintos proyectos, para obtener una medida aproximada de la actividad que estamos teniendo en nuestro proyecto con respecto a otros.
+Para ello, se utilizará Activiti-Api como base, un proyecto desarrollado por David Blanco Alonso que nos permite obtener determinadas métricas que se usarán en las comparaciones y GitHub como repositorio donde alojar nuestro trabajo.
+
+El proyecto se desglosa en los siguientes apartados:
 
 * Introducción: pretende presentar las ideas tras el proyecto.
 
