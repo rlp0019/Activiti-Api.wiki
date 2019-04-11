@@ -26,10 +26,16 @@ Para definir esas métricas, se ha de tener en cuenta que estén caracterizadas 
 * Las métricas deben ser intuitivas y guardar relación con el atributo que se está midiendo.
 * También han de presentar resultados que no permitan la ambigüedad.
 * El cálculo matemático de las métricas, en caso de que lo haya, no debe emplear medidas que den como consecuencia unidades extrañas.
-* Cualquier métrica ha de ser independiente del lenguaje de programación utilizado.
 * Las métricas deben ayudar a conseguir un producto final de alta calidad.
 
 En el proyecto se ha tratado de mantener la funcionalidad inicial en todo momento, tratando de mejorar la facilidad de uso y el aspecto visual, así como incluyendo mejoras en la herramienta.
+
+En cuanto a las métricas, en el proyecto se han incluido únicamente métricas de proceso, es decir, aquellas que nos permiten conocer el proceso realizado para la creación del proyecto, poder medirlo y obtener conclusiones para minimizar el tiempo de desarrollo o bien mejorar determinado aspecto del proceso técnico que de lugar a pérdidas de calidad del proyecto final.
+
+Los valores umbrales para la obtención de conclusiones son el primer cuartil como valor mínimo y el tercer cuartil como el máximo. Dependiendo de las métricas, se utilizan distintas comparaciones:
+* En aquellas cuyo mínimo sea el mejor valor, los resultados menores que el primer cuartil serán los mejores, mientras que los mayor que el tercer cuartil serán considerados los peores.
+* En el caso de que el mejor valor sea el máximo, ocurrirá al contrario que en el caso anterior.
+* Finalmente, si necesitamos que estén entre ambos valores, únicamente el rango entre el primer y tercer cuartil serán considerados buenos, y el resto de valores serán negativos.
 
 ### Pruebas de software
 Las pruebas de software son una actividad del proceso de control de calidad. El objetivo de la realización de estas pruebas es proporcionar información objetiva sobre la calidad del producto o el encontrar posibles errores que existan en el código. [5](https://es.wikipedia.org/wiki/Pruebas_de_software)
