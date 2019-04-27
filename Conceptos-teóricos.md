@@ -49,3 +49,99 @@ Atendiendo al tipo de ejecución nos encontramos con otros dos tipos que he util
 * Automáticas, si se pueden realizar sin que una persona se encargue de ejecutarlas.
 
 Finalmente, dependiendo de lo que comprueben, tenemos las pruebas funcionales con test como los unitarios, de componentes, de integración, etc. y las no funcionales, con test como los de compatibilidad, de seguridad, de stress, etc.
+
+### Refactorización
+La refactorización es un proceso utilizado en la ingeniería del software, que consiste en modificar los elementos internos de la programación para asegurar una mejor mantenibilidad, reducir los defectos del código, aumentar la consistencia o presentar mayor claridad. Todo ello se realiza sin variar la funcionalidad externa del software. [6](https://es.wikipedia.org/wiki/Refactorizaci%C3%B3n)
+
+A lo largo del desarrollo de este proyecto he intentado centrar las refactorizaciones en mejorar la mantenibilidad del código existente, en reducir los code smell, por ejemplo los métodos muy largos, en eliminar la duplicidad del código y tratar de reducir todo lo posible la complicidad del mismo.
+
+### Métricas de evolución
+En el punto Calidad del software y medidas de calidad, explico que son las métricas y para que se utilizan. En concreto, las métricas utilizadas en este proyecto han sido las métricas de evolución o métricas de medición del desarrollo de un proyecto.
+
+Las métricas utilizadas se han obtenido de las métricas existentes en la tesis de Jacek Ratzinger, sPACE Software Project Assessment in the Course of Evolution, centrándonos en aquellas que podemos obtener del repositorio y que nos presentan información relevante sobre el desarrollo del mismo. [7](https://www.inf.usi.ch/jazayeri/docs/Thesis_Jacek_Ratzinger.pdf)
+
+Las seleccionadas se dividen en varios grupos y en cada una de ellas voy a adjuntar la una tabla con la descripción de la métrica en formato ISO 9126:
+
+#### Equipo de desarrollo:
+Estas métricas permiten conocer qué personas trabajan en el desarrollo del proyecto, así como su grado de actividad en el mismo.
+
+* **CambioPorAutor:** indica la cantidad de cambios que ha realizado cada uno de los autores.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/CambioPorAutor.png|alt=octocat]]
+  
+* **ContadorAutor:** indica el número total de autores en el proyecto normalizado sobre el total de cambios.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/ContadorAutor.png|alt=octocat]]
+
+* **IssuesPorAutor:** indica el número de issues que ha creado cada autor.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/IssuesPorAutor.png|alt=octocat]]
+  
+#### Proceso de orientación:
+Agrupa las métricas que muestran el camino seguido por el equipo de trabajo con respecto a los issues del proyecto. Presentan alguna variación con las definidas en la tesis, puesto que las tareas declaradas en GitHub no pueden clasificarse mediante prioridades.
+  
+* **ContadorTareas:** indica el número total de tareas normalizado sobre el total de cambios.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/ContadorTareas.png|alt=octocat]]
+  
+* **MediaDiasCierre:** indica la media de días en cerrar un issue.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/MediaDiasCierre.png|alt=octocat]]
+  
+* **NumeroCambiosSinMensaje:** indica el número de cambios del proyecto en los que no se ha escrito ningún mensaje que indique los cambios realizados.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/NumeroCambiosSinMensaje.png|alt=octocat]]
+  
+* **NumeroIssues:** indica el número total de issues creadas en el proyecto.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/NumeroIssues.png|alt=octocat]]
+  
+* **NumeroIssuesCerradas:** indica el número de issues creados que han sido cerradas.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/NumeroIssuesCerradas.png|alt=octocat]]
+  
+* **PorcentajeIssuesCerradas:** indica el porcentaje del total de issues que han sido cerradas.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/PorcentajeIssuesCerradas.png|alt=octocat]]
+
+#### Restricciones temporales:
+Diversas métricas que ayudarán a comprender el tiempo que se dedica a las acciones o cambios llevados a cabo, para poder calcular un coste si es necesario.
+
+* **CommitPorDia:** indica el número de commits que se han realizado cada día de la semana.
+  
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/CommitPorDia.png|alt=octocat]]
+
+* **CommitPorMes:** indica el número de commits que se han realizado cada mes.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/CommitPorMes.png|alt=octocat]]
+
+* **ContadorCambiosPico:** indica el número de cambios realizados en el mes con mayor número de ellos, normalizado sobre el total de cambios.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/ContadorCambiosPico.png|alt=octocat]]
+
+* **DiasPrimerUltimoCommit:** indica los días transcurridos entre el primer commit y el último.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/DiasPrimerUltimoCommit.png|alt=octocat]]
+
+* **MediaDiasCambio:** indica el número de días de media que pasan entre cada cambio.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/MediaDiasCambio.png|alt=octocat]]
+
+* **RatioActividadCambio:** indica el número total de cambios producidos entre el número de meses.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/RatioActividadCambio.png|alt=octocat]]
+
+* **RelacionMesPico:** indica el mes en el que más cambios se han producido.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/RelacionMesPico.png|alt=octocat]]
+
+* **UltimaModificacion:** indica la última fecha en que se realizó un commit.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/UltimaModificacion.png|alt=octocat]]
+
+#### Relevancia del proyecto:
+Es la última de las métricas utilizadas, plantea de forma superficial la importancia del proyecto, contando la cantidad de usuarios que han marcado el proyecto como favorito.
+
+* **NumeroFavoritos o NumeroWatchers:** indica la cantidad de usuarios que han marcado como favorito determinado proyecto y por lo tanto, que están interesados en el mismo.
+
+[[https://github.com/rlp0019/Activiti-Api/blob/master/memo/imagenes/metricas/NumeroFavoritos.png|alt=octocat]]
